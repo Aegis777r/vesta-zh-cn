@@ -1,0 +1,17 @@
+# Logs and local runtime config
+*.log
+*.ini
+
+# Build intermediates
+*.o
+*.obj
+*.pdb
+*.exp
+*.lib
+
+# Extracted raw binary string dump
+tools/extracted_strings.txt
+
+# OS junk
+.DS_Store
+Thumbs.db

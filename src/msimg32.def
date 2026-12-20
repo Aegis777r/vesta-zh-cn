@@ -1,0 +1,7 @@
+LIBRARY MSIMG32
+EXPORTS
+    AlphaBlend=ProxyAlphaBlend
+    DllInitialize=ProxyDllInitialize
+    GradientFill=ProxyGradientFill
+    TransparentBlt=ProxyTransparentBlt
+    vSetDdrawflag=ProxyVSetDdrawflag
